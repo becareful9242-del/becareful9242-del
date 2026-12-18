@@ -1,4 +1,4 @@
-![Aspiring Web Developer](https://scontent.fdac191-1.fna.fbcdn.net/v/t39.30808-6/657386656_918355311059223_2283079442354595584_n.jpg?stp=dst-jpg_tt6&cstp=mx960x958&ctp=s960x958&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=UDc2Z2qXrn0Q7kNvwHVpFkD&_nc_oc=Adqw_6j2FUpfvo-xk2Hj0FuPRdCwNqOrzCQSqQKdwOvKPuOwyboJt0t4jWWk92YY7n8&_nc_zt=23&_nc_ht=scontent.fdac191-1.fna&_nc_gid=YLPWaJab2xXTceyrgVrCSQ&_nc_ss=7b3a8&oh=00_AQXTPMXLPOTrMWMEr9ZFeMlLrqvTzmJFo7NoTdCZrGsTMw&oe=6B2B53AE)
+
 
 ### Hi there 👋, I am Tasin
 #### Aspiring Web Developer
